@@ -31,5 +31,17 @@
 
 
 
-
-
+# 2- MODELLAZIONE RUOTA 
+### Andiamo a creare un cilindro posizionando i loop come in figura
+![](https://github.com/alessandrociprian/labmod17_ex2/blob/master/img/tutorial/RUOTE/RUOTA%201.PNG)
+### Andiamo a selezionare le superfici circonferenziali come in figura e scalandola in modo proporzionale al dimnesionamento delle figure 
+![](https://github.com/alessandrociprian/labmod17_ex2/blob/master/img/tutorial/RUOTE/RUOTA%202.PNG)
+### Ripetiamo l'operazione in modo da ottenere una superficie pulita e, sistemando i loop circonferenziali cerchiamo da mantenere le forme pulite e "rette" anche dopo il turbosmooth
+![](https://github.com/alessandrociprian/labmod17_ex2/blob/master/img/tutorial/RUOTE/RUOTA%203.PNG)
+![](https://github.com/alessandrociprian/labmod17_ex2/blob/master/img/tutorial/RUOTE/RUOTA%204.PNG)
+![](https://github.com/alessandrociprian/labmod17_ex2/blob/master/img/tutorial/RUOTE/RUOTA%205.PNG)
+### Andiamo a posizionare un box al di sopra della nostra ruota centrata nel nostro world space.. essa sarà la sezione che entrerà all'interno della struttura del carrello. uniamo le componenti con "attach" e "bridge" in modo da avere una superficie unica. 
+![](https://github.com/alessandrociprian/labmod17_ex2/blob/master/img/tutorial/RUOTE/RUOTA%206.PNG)
+![](https://github.com/alessandrociprian/labmod17_ex2/blob/master/img/tutorial/RUOTE/RUOTA%207.PNG)
+### Creiamo attraverso un cilindro scalato e modificato una superficie che ricordi un alloggiamento di una vite, il tutto è creato scalando e muovendo le superfici e le componenti. 
+![](https://github.com/alessandrociprian/labmod17_ex2/blob/master/img/tutorial/RUOTE/RUOTA%208.PNG)
